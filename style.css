@@ -1,0 +1,58 @@
+body{
+    Background-color: #2e93c9;
+}
+
+.one{
+    Background-color: #e8c3d5;
+    Text-align: Center;
+    Font-size: 50px;
+    color: #6c1d2c;
+
+}
+
+h3{
+    Text-align: Center;
+}
+
+.two{
+Background-color: #208825b5;
+Font-size: 32px;
+color: #f2efeb;
+}
+
+.three{
+    Background-color: #7f4724;
+    Font-size: 32px;
+    color: #c4a4fe;
+}
+
+.Four {
+   Background-color: #965c30f6;
+   Font-size: 32px;
+   color: #78c1e3;
+
+}
+
+.five{
+    Background-color: #53128c;
+    Font-size: 32px;
+    color: #f4bfe4;
+}
+
+.six{
+    background-color: #a15d0b;
+    Font-size: 32px;
+    color: #0ad6fa;
+}
+
+.Seven{
+    background-color: #9e082b;
+    Text-align: Center;
+    Font-size: 50px;
+    color: #abe609;
+}
+
+a{
+    Font-size: 29px;
+    color: #1b2a27;
+}
